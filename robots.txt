@@ -10,6 +10,5 @@ Sitemap: https://saith96.github.io/loss-function/sitemap.xml
 Sitemap: https://saith96.github.io/mazeward-site/sitemap.xml
 Sitemap: https://saith96.github.io/yuzu-site/sitemap.xml
 Sitemap: https://saith96.github.io/driftdash-site/sitemap.xml
-Sitemap: https://saith96.github.io/temporef-site/sitemap.xml
 Sitemap: https://saith96.github.io/runmate-site/sitemap.xml
 Sitemap: https://saith96.github.io/sitemap-root.xml
