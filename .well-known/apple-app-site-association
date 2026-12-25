@@ -33,6 +33,72 @@
       "comment": "Singlark deep links: addsong, songs, workout, practice, checkup"
      }
     ]
+   },
+   {
+    "appIDs": [
+     "3W7FM3GX74.com.saithdevelopments.travelfrench"
+    ],
+    "components": [
+     {
+      "/": "/tripspeak-site/l/*",
+      "comment": "TripSpeak deep links: today, review, phrasebook, say"
+     }
+    ]
+   },
+   {
+    "appIDs": [
+     "3W7FM3GX74.com.saithdevelopments.runmate"
+    ],
+    "components": [
+     {
+      "/": "/runmate-site/l/*",
+      "comment": "RunMeety deep links: runs, my-runs, pro"
+     }
+    ]
+   },
+   {
+    "appIDs": [
+     "3W7FM3GX74.com.saithdevelopments.bouncebastion"
+    ],
+    "components": [
+     {
+      "/": "/bounce-bastion/l/*",
+      "comment": "Bounce Bastion deep links: daily, play"
+     }
+    ]
+   },
+   {
+    "appIDs": [
+     "3W7FM3GX74.com.saithdevelopments.mazeward"
+    ],
+    "components": [
+     {
+      "/": "/mazeward-site/l/*",
+      "comment": "Mazeward deep links: daily, play"
+     }
+    ]
+   },
+   {
+    "appIDs": [
+     "3W7FM3GX74.com.saithdevelopments.yuzu"
+    ],
+    "components": [
+     {
+      "/": "/yuzu-site/l/*",
+      "comment": "Yuzu deep links: garden, secret, play"
+     }
+    ]
+   },
+   {
+    "appIDs": [
+     "3W7FM3GX74.com.saithdevelopments.lossfunction"
+    ],
+    "components": [
+     {
+      "/": "/loss-function/l/*",
+      "comment": "Loss Function deep links: play"
+     }
+    ]
    }
   ]
  }

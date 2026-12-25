@@ -24,5 +24,89 @@
         "7D:D1:E4:E4:2E:04:F5:35:E2:3E:97:85:59:B3:35:55:56:E5:5F:C3:88:A4:19:64:D9:D2:5E:4C:6A:ED:D0:EE"
       ]
     }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.saithdevelopments.travelfrench",
+      "sha256_cert_fingerprints": [
+        "31:A4:49:A0:1F:BF:24:A0:2E:83:2B:7F:4E:31:5A:6E:A9:8A:45:1B:F2:50:AD:E4:B0:0E:A9:F9:2C:C2:D6:A7"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.saithdevelopments.runmate",
+      "sha256_cert_fingerprints": [
+        "26:23:58:78:DE:BD:0F:5F:97:E0:DC:65:25:22:56:19:D5:90:CA:19:EF:DD:8C:E6:FC:FE:62:E5:B7:11:1C:19"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.saithdevelopments.bouncebastion",
+      "sha256_cert_fingerprints": [
+        "59:9B:D8:95:F0:EE:53:8C:F4:2C:FD:56:7A:1B:45:F2:77:5C:D6:DE:C6:FE:EE:B0:7F:7C:2F:71:99:31:B3:03"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.saithdevelopments.mazeward",
+      "sha256_cert_fingerprints": [
+        "98:F4:69:A2:D3:3A:3F:8A:2B:9E:49:34:B0:07:13:54:39:7C:8D:35:AB:0A:AF:42:A1:20:47:D6:97:C4:CD:9B"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.saithdevelopments.yuzu",
+      "sha256_cert_fingerprints": [
+        "EF:6D:FC:F1:48:F7:88:22:58:D0:D5:10:F6:17:E4:3B:CA:EA:6D:D7:6B:A9:E1:2D:1A:83:48:27:E6:28:90:F4"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.saithdevelopments.lossfunction",
+      "sha256_cert_fingerprints": [
+        "7B:90:5E:22:12:9F:95:A3:A1:AE:F0:D4:07:A6:D7:95:D1:E0:29:43:20:EB:33:BF:2B:CC:6D:3E:6A:D6:0B:97"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.saithdevelopments.sitspark",
+      "sha256_cert_fingerprints": [
+        "10:B1:80:84:CC:80:87:2F:4E:4C:56:B0:FD:0B:B6:32:9D:6E:66:32:E9:B6:DF:05:88:32:15:EB:87:38:C1:77"
+      ]
+    }
   }
 ]
